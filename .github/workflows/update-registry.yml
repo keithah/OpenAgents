@@ -14,7 +14,7 @@ permissions:
 
 jobs:
   update-and-validate-registry:
-    runs-on: ubicloud-standard-2
+    runs-on: ubuntu-latest
     
     steps:
       - name: Checkout repository
